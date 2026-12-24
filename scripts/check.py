@@ -33,7 +33,7 @@ def check_note(n, people, private):
     if f.get("audience") != "public": say("audience must be public")
     if kind == "home" and (slug not in vault.HOMES or f.get("home") != slug): say("home must be this home's own key")
     if kind == "how" and f.get("home") != "all": say("home must be all")
-    if f.get("status") not in ("open", "being set up", "in use"): say("status must be open, being set up or in use")
+    if f.get("status") not in ("open", "building in progress", "in use"): say("status must be open, building in progress or in use")
     today = datetime.date.today().isoformat()
     listed = {}
     for s in f.get("sources") or []:

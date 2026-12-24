@@ -10,7 +10,7 @@ One rule comes before the rest: **a fact enters only if anyone can open its sour
 | `url` | the page a reader should open first |
 | `home` | `eric-osborne` for the home note, `all` for a note in `how/` |
 | `kind` | `home` or `how` |
-| `status` | `open` or `being set up` for the home, `in use` for a `how/` note |
+| `status` | `open` or `building in progress` for the home, `in use` for a `how/` note |
 | `audience` | always `public` |
 | `updated` | the day the note was last read against its sources |
 | `short` | the note in one line, used in the index and the digest |

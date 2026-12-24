@@ -4,7 +4,7 @@ This repository is meant to be public. Write only what anyone may read.
 
 ## Eric Osborne: the rules for words
 
-1. Eric Osborne has not agreed to anything. Every page says it was set up by a friend before Eric Osborne was asked. Never "agreed", "partnered", "approved" or "official", and never an ask.
+1. This home is public and unofficial, a friend's tribute. Eric Osborne has not agreed to anything. Every page says it was set up by a friend before Eric Osborne was asked. Never "agreed", "partnered", "approved" or "official", and never an ask.
 2. Only what Eric Osborne publishes publicly, or what a church page says in public, each with the page and the day.
 3. No pronoun is used for Eric Osborne: say the name again.
 4. No medical or therapeutic claim. Doses, ceremony practice, legal matters are pointed to, never retold.

@@ -3,7 +3,7 @@ title: "Eric Osborne"
 url: https://ericsosborne.com/
 home: eric-osborne
 kind: home
-status: being set up
+status: building in progress
 audience: public
 updated: 2026-12-24
 short: "Mentor, author, speaker and a co-founder of Psanctuary. A home on GitHub set up by a friend before Eric Osborne was asked."
@@ -24,6 +24,8 @@ sources:
 Mentor, author, speaker and a co-founder of Psanctuary. A home on GitHub set up by a friend before Eric Osborne was asked.
 
 ## Always say
+
+- Unofficial: this is not Eric Osborne's own account. It is a friend's tribute, and it is public. Eric Osborne can keep it, or have it gone, with one word.
 
 - This home on GitHub was set up for Eric Osborne by a friend, Christopher (drasticstatic on GitHub), before Eric Osborne was asked. Eric Osborne has not agreed to anything; one word changes it, hands it over or closes it.
 

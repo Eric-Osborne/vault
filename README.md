@@ -1,4 +1,7 @@
-# Eric Osborne: the vault
+# Unofficial: the vault of a home set up for Eric Osborne by a friend
+
+> [!IMPORTANT]
+> **Unofficial. This is not Eric Osborne's own account.** It is a tribute, made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. Eric Osborne has not been asked about it and has not agreed to anything. The real front door is Eric Osborne's own site: **<https://ericsosborne.com/>**. One word from Eric Osborne keeps this home or closes it. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
 
 *What this home says about itself in public, with the page each fact was read on and the day.*
 
