@@ -1,9 +1,9 @@
 # Unofficial: this is not Eric Osborne's own account
 
 **This home is a tribute, made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne.**
-He has not been asked about it and has not agreed to anything. (True on December 24, 2026. When that changes, this line changes.)
+Eric Osborne has not been asked about it and has not agreed to anything. (True on December 24, 2026. When that changes, this line changes.)
 
-**His own site is the real front door: <https://ericsosborne.com/>.** This home is public, and it is his to keep, or gone, on one word from him.
+**Eric Osborne's own site is the real front door: <https://ericsosborne.com/>.** This home is public. It is still finding its fit with what Eric Osborne is doing, and becomes Eric Osborne's only if Eric Osborne takes the keys. One word from Eric Osborne keeps it or closes it.
 
 | | |
 | --- | --- |
